@@ -1,71 +1,98 @@
 # Fashion Product Catalogue & Pricing Analytics
 
-An interactive analytics project that explores fashion product catalogues, pricing patterns, discount strategies, and product relationships using Python, unsupervised machine learning, and association rule mining.
+An interactive data analytics project exploring fashion product catalogues, pricing patterns, discount strategies, and product relationships using Python, unsupervised machine learning, and association rule mining.
+
+**🚀 Live Dashboard:** https://fashion-pricing-analysis.streamlit.app/
+
+**📂 GitHub Repository:** https://github.com/sambit139/Fashion-Pricing-Analysis
+
+---
 
 ## Overview
 
-E-commerce fashion platforms contain large product catalogues with varying prices, discounts, brands, and product categories.
+E-commerce fashion platforms contain extensive product catalogues with varying prices, discounts, brands, and product categories.
 
 This project analyses a fashion product dataset to:
+
 - Examine product pricing and discount distributions.
 - Identify distinct product pricing segments using clustering.
-- Discover associations between brands, categories, and product attributes.
+- Discover associations between brands and product attributes.
+- Analyse pricing patterns across platforms and categories.
 - Present analytical findings through an interactive Streamlit dashboard.
 
-## Dashboard Features
+## Dashboard Screenshots
 
-The Streamlit dashboard is divided into four sections:
+The dashboard consists of four main analytical sections.
 
 ### 1. Overview
-- Dataset statistics and cleaning summary.
-- Platform distribution.
-- Exploratory data analysis visualisations.
+
+Dataset statistics, cleaning summary, platform distribution and exploratory data analysis.
+
+![Overview Dashboard](screenshots/overview/overview-01.png)
+
+![Exploratory Data Analysis](screenshots/overview/overview-02.png)
 
 ### 2. Pricing Analytics
-- Discount distribution and discount tiers.
-- Platform-wise and category-wise pricing analysis.
-- Brand positioning and pricing comparisons.
+
+Discount distributions, pricing tiers, platform-wise and category-wise pricing analysis, and brand positioning.
+
+![Pricing Analytics](screenshots/pricing/pricing-01.png)
+
+![Category Pricing Analysis](screenshots/pricing/pricing-02.png)
+
+![Brand Positioning](screenshots/pricing/pricing-03.png)
 
 ### 3. Clustering Analysis
-- K-Means clustering.
-- Elbow method and silhouette analysis.
-- Davies-Bouldin Index comparison.
-- Hierarchical clustering using Ward linkage.
-- PCA-based visualisation of product segments.
-- Cluster profiling based on pricing characteristics.
+
+K-Means segmentation, evaluation metrics, cluster profiles, PCA visualisation and hierarchical clustering.
+
+![Clustering Evaluation](screenshots/clustering/clustering-01.png)
+
+![Cluster Profiles](screenshots/clustering/clustering-02.png)
+
+![PCA Visualisation](screenshots/clustering/clustering-03.png)
+
+![Hierarchical Clustering](screenshots/clustering/clustering-04.png)
 
 ### 4. Association Rule Mining
-- Apriori-based association rule mining.
-- Listing-level and brand-level associations.
-- Support, confidence, and lift analysis.
-- Permutation baseline analysis.
+
+Apriori-based association analysis at listing and brand levels, evaluated using support, confidence and lift.
+
+![Listing Association Rules](screenshots/association/association-01.png)
+
+![Brand Association Rules](screenshots/association/association-02.png)
+
+![Permutation Baseline Analysis](screenshots/association/association-03.png)
 
 ## Methodology
 
 ### Data Cleaning and Preprocessing
-The dataset undergoes:
+
+The dataset underwent:
+
 - Missing and zero-price handling.
-- Removal of records where selling price exceeds MRP.
+- Removal of records where selling price exceeded MRP.
 - Duplicate removal.
 - Winsorisation of extreme values.
 - Feature preparation for clustering.
 
-The cleaning process reduced the dataset from 194,242 raw rows to 90,882 cleaned records.
+The cleaning process reduced the dataset from **194,242 raw rows to 90,882 cleaned records**.
 
 ### K-Means Clustering
 
 K-Means was applied using three pricing-related features:
+
 - Log-transformed MRP.
 - Log-transformed selling price.
 - Discount percentage.
 
-The number of clusters was evaluated using SSE, Silhouette Score, and Davies-Bouldin Index.
+The number of clusters was evaluated using SSE, Silhouette Score and Davies-Bouldin Index.
 
-Five clusters were selected for the final segmentation, balancing the clustering evaluation results.
+Five clusters were selected for the final segmentation based on the clustering evaluation results.
 
 ### Hierarchical Clustering
 
-Ward-linkage hierarchical clustering was also performed on a sample of 6,000 records.
+Ward-linkage hierarchical clustering was performed on a sample of 6,000 records.
 
 A dendrogram was generated to visualise the hierarchical structure and compare the resulting segmentation with K-Means.
 
@@ -73,25 +100,29 @@ A dendrogram was generated to visualise the hierarchical structure and compare t
 
 PCA was used to reduce the feature space to two dimensions for visualisation.
 
-The first two principal components explain approximately 99.7% of the variance in the scaled clustering features.
+The first two principal components explain approximately **99.7% of the variance** in the scaled clustering features.
 
 ### Association Rule Mining
 
 A custom Apriori implementation was used to identify frequently occurring item combinations and generate association rules.
 
 The analysis was performed at:
+
 - Listing level.
 - Brand level.
 
 Rules were evaluated using:
-- Support
-- Confidence
-- Lift
+
+- Support.
+- Confidence.
+- Lift.
+
+A permutation-based baseline was also used to examine the strength of observed associations.
 
 ## Key Results
 
-| Analysis | Result |
-|---|---|
+| Metric | Result |
+|---|---:|
 | Raw dataset | 194,242 rows |
 | Cleaned dataset | 90,882 rows |
 | Final K-Means clusters | 5 |
@@ -104,14 +135,16 @@ Rules were evaluated using:
 
 ## Technology Stack
 
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- SciPy
-- Matplotlib
-- Plotly
-- Streamlit
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| Pandas | Data manipulation and preprocessing |
+| NumPy | Numerical operations |
+| Scikit-learn | K-Means, scaling, PCA and evaluation |
+| SciPy | Hierarchical clustering |
+| Matplotlib | Statistical visualisations |
+| Plotly | Interactive charts |
+| Streamlit | Interactive dashboard and deployment |
 
 ## Project Structure
 
@@ -123,6 +156,12 @@ Fashion-Pricing-Analysis/
 ├── requirements.txt
 ├── .gitignore
 ├── README.md
+│
+├── screenshots/
+│   ├── overview/
+│   ├── pricing/
+│   ├── clustering/
+│   └── association/
 │
 └── output/
     ├── fig1_eda.png
@@ -152,9 +191,7 @@ cd Fashion-Pricing-Analysis
 python -m venv .venv
 ```
 
-Activate it:
-
-Windows PowerShell:
+Activate it using Windows PowerShell:
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
@@ -178,7 +215,7 @@ The dashboard uses precomputed analytical outputs stored in the `output/` direct
 
 To execute the complete analysis pipeline, obtain the original dataset separately and place `Fashion Data.csv` in the project root.
 
-Then run:
+Run:
 
 ```bash
 python fashion_catalog_mining.py "Fashion Data.csv" "output"
@@ -204,8 +241,10 @@ This regenerates the analytical outputs used by the dashboard.
 
 ## Author
 
-Sambit Sarkar
+**Sambit Sarkar**
 
 Computer Engineering
 
-GitHub: https://github.com/sambit139
+[GitHub Profile](https://github.com/sambit139)
+
+[Live Dashboard](https://fashion-pricing-analysis.streamlit.app/)
