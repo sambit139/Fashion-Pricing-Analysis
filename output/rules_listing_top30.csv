@@ -1,0 +1,31 @@
+antecedent,consequent,support,confidence,lift,n_ant
+Brand=VENUS & Platform=Bijnis,Category=men_Slippers,0.625,60.426,9.857,2
+Brand=VENUS & PriceTier=<300,Category=men_Slippers,0.618,58.603,9.56,2
+Brand=VENUS & Discount=30-50%,Category=men_Slippers,0.624,50.445,8.229,2
+Brand=VENUS,Category=men_Slippers,0.625,50.31,8.207,1
+Discount=70%+ & Platform=Ajio,Category=Sarees,1.056,53.452,8.128,2
+Brand=LIBERTY & Platform=Udaan,Category=Footwear,0.958,100.0,6.916,2
+Brand=LIBERTY & Discount=30-50%,Category=Footwear,0.845,99.611,6.89,2
+Category=Kurta Suit Sets & Platform=Ajio,PriceTier=1500+,0.646,64.364,6.835,2
+Brand=LIBERTY,Category=Footwear,0.958,97.975,6.776,1
+Discount=50-70% & PriceTier=1500+,Category=Sarees,0.776,44.284,6.733,2
+PriceTier=700-1500 & Platform=Udaan,Category=Women's Ethnic,1.983,54.098,6.237,2
+Discount=30-50% & Platform=Bijnis,Category=men_Slippers,2.946,35.429,5.78,2
+Discount=10-30% & Platform=Ajio,PriceTier=1500+,1.391,51.029,5.419,2
+Platform=Ajio & Colour=green,Category=Sarees,0.645,35.216,5.355,2
+Category=Dresses & Platform=Ajio,PriceTier=1500+,0.727,50.152,5.326,2
+Discount=10-30% & PriceTier=<300,Category=Footwear,1.254,76.051,5.26,2
+PriceTier=<300 & Platform=Bijnis,Category=men_Slippers,5.6,32.132,5.242,2
+Discount=10-30% & Platform=Udaan,Category=Footwear,1.982,73.48,5.082,2
+Colour=green,Category=Sarees,0.645,32.592,4.956,1
+Category=830316018,Platform=Ajio B2B,0.53,100.0,4.901,1
+Category=Kurtas & PriceTier=<300,Platform=Ajio B2B,0.512,99.359,4.87,2
+Category=Kurta Suit Sets & PriceTier=300-700,Platform=Ajio B2B,0.743,98.974,4.851,2
+Discount=70%+ & Platform=Udaan,Category=Women's Ethnic,2.765,41.62,4.798,2
+Discount=0-10% & Platform=Ajio,PriceTier=1500+,1.823,45.138,4.793,2
+Discount=50-70% & Platform=Ajio,Category=Sarees,1.916,31.46,4.784,2
+Discount=0-10%,PriceTier=1500+,1.855,44.876,4.766,1
+Category=Night&LoungeWearSets,Platform=Ajio,0.513,100.0,4.725,1
+Category=Sarees & Colour=green,Platform=Ajio,0.645,100.0,4.725,2
+Category=Tops & PriceTier=<300,Platform=Ajio B2B,0.613,96.2,4.715,2
+PriceTier=1500+ & Colour=green,Platform=Ajio,0.698,99.686,4.71,2

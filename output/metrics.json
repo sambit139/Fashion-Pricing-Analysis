@@ -1,0 +1,947 @@
+{
+ "rows_raw": 194242,
+ "corrupt_rows": 2,
+ "audit": {
+  "missing_size_pct": 60.0,
+  "missing_colour_pct": 70.8,
+  "missing_rating_pct": 0.6,
+  "rating_zero_pct": 81.9,
+  "rating_median": 0.0,
+  "selling_price_zero": 14997,
+  "mrp_zero": 12992,
+  "sp_gt_mrp": 228,
+  "mrp_max": 5996401.0,
+  "mrp_p99": 7139.0,
+  "mrp_p999": 16985.0,
+  "rated_share_by_platform_pct": {
+   "Ajio": 0.0,
+   "Ajio B2B": 0.0,
+   "Ajio Trends": 0.0,
+   "Bijnis": 0.0,
+   "Udaan": 96.5
+  }
+ },
+ "cleaning_funnel": {
+  "start": 194240,
+  "after_zero_price_removed": 179230,
+  "after_sp_le_mrp": 179015,
+  "after_dedup": 90882
+ },
+ "winsor_caps": {
+  "mrp_p99.5": 11232.570000000007,
+  "sp_p99.5": 7439.875000000029
+ },
+ "clean_rows": 90882,
+ "after_stats": {
+  "sp_w": {
+   "count": 90882.0,
+   "mean": 683.42,
+   "std": 880.08,
+   "min": 18.0,
+   "50%": 397.0,
+   "99%": 4799.0,
+   "max": 7439.88
+  },
+  "mrp_w": {
+   "count": 90882.0,
+   "mean": 1505.25,
+   "std": 1585.64,
+   "min": 32.0,
+   "50%": 999.0,
+   "99%": 8999.0,
+   "max": 11232.57
+  },
+  "discount_pct": {
+   "count": 90882.0,
+   "mean": 52.62,
+   "std": 20.14,
+   "min": 0.0,
+   "50%": 54.24,
+   "99%": 87.03,
+   "max": 99.54
+  }
+ },
+ "before_stats": {
+  "selling_price": {
+   "count": 194240.0,
+   "mean": 588.3,
+   "std": 1269.1,
+   "min": 0.0,
+   "50%": 357.0,
+   "99%": 3520.0,
+   "max": 191730.0
+  },
+  "mrp": {
+   "count": 194240.0,
+   "mean": 1436.6,
+   "std": 17793.7,
+   "min": 0.0,
+   "50%": 999.0,
+   "99%": 7139.0,
+   "max": 5996401.0
+  }
+ },
+ "n_brands": 4344,
+ "n_categories": 195,
+ "discount_summary": {
+  "count": 90882.0,
+  "mean": 52.62,
+  "std": 20.14,
+  "min": 0.0,
+  "25%": 39.28,
+  "50%": 54.24,
+  "75%": 68.21,
+  "max": 99.54
+ },
+ "rows_by_platform": {
+  "Udaan": 26662,
+  "Bijnis": 21899,
+  "Ajio": 19233,
+  "Ajio B2B": 18543,
+  "Ajio Trends": 4545
+ },
+ "disc_tier_share": {
+  "0-10%": 4.1,
+  "10-30%": 7.8,
+  "30-50%": 30.9,
+  "50-70%": 36.0,
+  "70%+": 21.1
+ },
+ "segment_counts": {
+  "Footwear": 35008,
+  "Ethnic": 22530,
+  "Western": 21708,
+  "Other": 11636
+ },
+ "kmeans_grid": [
+  {
+   "k": 2,
+   "sse": 161296.6022,
+   "silhouette": 0.3709,
+   "dbi": 1.0737
+  },
+  {
+   "k": 3,
+   "sse": 110071.0589,
+   "silhouette": 0.3682,
+   "dbi": 0.9314
+  },
+  {
+   "k": 4,
+   "sse": 86643.8339,
+   "silhouette": 0.3441,
+   "dbi": 0.9426
+  },
+  {
+   "k": 5,
+   "sse": 70026.2157,
+   "silhouette": 0.3546,
+   "dbi": 0.8494
+  },
+  {
+   "k": 6,
+   "sse": 60112.9009,
+   "silhouette": 0.3529,
+   "dbi": 0.876
+  },
+  {
+   "k": 7,
+   "sse": 52891.6407,
+   "silhouette": 0.341,
+   "dbi": 0.874
+  },
+  {
+   "k": 8,
+   "sse": 46458.7564,
+   "silhouette": 0.3438,
+   "dbi": 0.8704
+  }
+ ],
+ "K": 5,
+ "kmeans_final": {
+  "silhouette": 0.35464715166509697,
+  "dbi": 0.8493920891961807,
+  "sse": 70026.21573685762
+ },
+ "ward": {
+  "sample": 6000,
+  "silhouette": 0.2991421837590492,
+  "dbi": 0.9400818287276753,
+  "ari_vs_kmeans": 0.5107636834676066,
+  "kmeans_sil_same_sample": 0.36021558720352065,
+  "kmeans_dbi_same_sample": 0.8420345148211112,
+  "top_merge_heights": [
+   33.3,
+   42.3,
+   43.6,
+   57.7,
+   74.7,
+   119.8
+  ]
+ },
+ "baselines": {
+  "random_labels_sil": -0.009339388580212665,
+  "price_quantile_bins_sil": 0.12849288595779193
+ },
+ "stability_ari_mean_sd": [
+  0.9823950568782471,
+  0.00927206275519922
+ ],
+ "pca_var": [
+  0.63,
+  0.367
+ ],
+ "cluster_profiles": [
+  {
+   "km": 0,
+   "n": 24956,
+   "share_pct": 27.5,
+   "med_mrp": 999.0,
+   "med_price": 282.0,
+   "med_disc": 69.1,
+   "top_platform": "Bijnis (35%)",
+   "top_categories": "Footwear, Men's Garments, Women's Ethnic"
+  },
+  {
+   "km": 1,
+   "n": 10532,
+   "share_pct": 11.6,
+   "med_mrp": 2299.0,
+   "med_price": 1703.5,
+   "med_disc": 26.0,
+   "top_platform": "Ajio (68%)",
+   "top_categories": "Sarees, Dresses, Tops"
+  },
+  {
+   "km": 2,
+   "n": 18886,
+   "share_pct": 20.8,
+   "med_mrp": 899.0,
+   "med_price": 512.0,
+   "med_disc": 41.5,
+   "top_platform": "Udaan (33%)",
+   "top_categories": "Footwear, Women's Ethnic, Tops"
+  },
+  {
+   "km": 3,
+   "n": 18232,
+   "share_pct": 20.1,
+   "med_mrp": 300.0,
+   "med_price": 165.0,
+   "med_disc": 46.1,
+   "top_platform": "Bijnis (52%)",
+   "top_categories": "Footwear, men_Slippers, women_Slippers"
+  },
+  {
+   "km": 4,
+   "n": 18276,
+   "share_pct": 20.1,
+   "med_mrp": 2500.0,
+   "med_price": 816.0,
+   "med_disc": 67.4,
+   "top_platform": "Ajio (40%)",
+   "top_categories": "Sarees, Women's Ethnic, Kurta Suit Sets"
+  }
+ ],
+ "modelB": {
+  "n": 25599,
+  "grid": [
+   {
+    "k": 2,
+    "silhouette": 0.2736916718135287,
+    "dbi": 1.3777392439476785
+   },
+   {
+    "k": 3,
+    "silhouette": 0.2695536935289493,
+    "dbi": 1.2482765400710114
+   },
+   {
+    "k": 4,
+    "silhouette": 0.2659790829349987,
+    "dbi": 1.252148066843882
+   },
+   {
+    "k": 5,
+    "silhouette": 0.26517337936245633,
+    "dbi": 1.077999970243078
+   },
+   {
+    "k": 6,
+    "silhouette": 0.26031021680370653,
+    "dbi": 1.08425388159153
+   }
+  ],
+  "k": 2,
+  "profile": [
+   {
+    "kb": 0,
+    "n": 13938,
+    "med_price": 471.0,
+    "med_disc": 64.33,
+    "med_rating": 3.6
+   },
+   {
+    "kb": 1,
+    "n": 11661,
+    "med_price": 212.0,
+    "med_disc": 46.31,
+    "med_rating": 3.2
+   }
+  ]
+ },
+ "rating_discount_spearman": [
+  0.1976243578102229,
+  9.257657163124016e-224
+ ],
+ "price_discount_spearman_all": -0.26066655559089846,
+ "apriori_listing": {
+  "n_tx": 90882,
+  "n_items": 104,
+  "n_frequent": 511,
+  "n_rules": 428,
+  "thresholds": [
+   0.005,
+   0.3,
+   1.2
+  ]
+ },
+ "top_rules_listing": [
+  {
+   "antecedent": "Brand=VENUS & Platform=Bijnis",
+   "consequent": "Category=men_Slippers",
+   "support": 0.62,
+   "confidence": 60.43,
+   "lift": 9.86,
+   "n_ant": 2
+  },
+  {
+   "antecedent": "Brand=VENUS & PriceTier=<300",
+   "consequent": "Category=men_Slippers",
+   "support": 0.62,
+   "confidence": 58.6,
+   "lift": 9.56,
+   "n_ant": 2
+  },
+  {
+   "antecedent": "Brand=VENUS & Discount=30-50%",
+   "consequent": "Category=men_Slippers",
+   "support": 0.62,
+   "confidence": 50.44,
+   "lift": 8.23,
+   "n_ant": 2
+  },
+  {
+   "antecedent": "Brand=VENUS",
+   "consequent": "Category=men_Slippers",
+   "support": 0.62,
+   "confidence": 50.31,
+   "lift": 8.21,
+   "n_ant": 1
+  },
+  {
+   "antecedent": "Discount=70%+ & Platform=Ajio",
+   "consequent": "Category=Sarees",
+   "support": 1.06,
+   "confidence": 53.45,
+   "lift": 8.13,
+   "n_ant": 2
+  },
+  {
+   "antecedent": "Brand=LIBERTY & Platform=Udaan",
+   "consequent": "Category=Footwear",
+   "support": 0.96,
+   "confidence": 100.0,
+   "lift": 6.92,
+   "n_ant": 2
+  },
+  {
+   "antecedent": "Brand=LIBERTY & Discount=30-50%",
+   "consequent": "Category=Footwear",
+   "support": 0.85,
+   "confidence": 99.61,
+   "lift": 6.89,
+   "n_ant": 2
+  },
+  {
+   "antecedent": "Category=Kurta Suit Sets & Platform=Ajio",
+   "consequent": "PriceTier=1500+",
+   "support": 0.65,
+   "confidence": 64.36,
+   "lift": 6.84,
+   "n_ant": 2
+  },
+  {
+   "antecedent": "Brand=LIBERTY",
+   "consequent": "Category=Footwear",
+   "support": 0.96,
+   "confidence": 97.98,
+   "lift": 6.78,
+   "n_ant": 1
+  },
+  {
+   "antecedent": "Discount=50-70% & PriceTier=1500+",
+   "consequent": "Category=Sarees",
+   "support": 0.78,
+   "confidence": 44.28,
+   "lift": 6.73,
+   "n_ant": 2
+  }
+ ],
+ "discount_rules_listing": [
+  {
+   "antecedent": "Brand=JANASYA",
+   "consequent": "Discount=70%+",
+   "support": 0.66,
+   "confidence": 79.26,
+   "lift": 3.75,
+   "n_ant": 1
+  },
+  {
+   "antecedent": "Brand=VENUS & Category=men_Slippers",
+   "consequent": "Discount=30-50%",
+   "support": 0.62,
+   "confidence": 99.82,
+   "lift": 3.24,
+   "n_ant": 2
+  },
+  {
+   "antecedent": "Brand=VENUS & Platform=Bijnis",
+   "consequent": "Discount=30-50%",
+   "support": 1.03,
+   "confidence": 99.57,
+   "lift": 3.23,
+   "n_ant": 2
+  },
+  {
+   "antecedent": "Brand=VENUS",
+   "consequent": "Discount=30-50%",
+   "support": 1.24,
+   "confidence": 99.56,
+   "lift": 3.23,
+   "n_ant": 1
+  },
+  {
+   "antecedent": "Brand=VENUS & PriceTier=<300",
+   "consequent": "Discount=30-50%",
+   "support": 1.05,
+   "confidence": 99.48,
+   "lift": 3.22,
+   "n_ant": 2
+  },
+  {
+   "antecedent": "Brand=ASIAN",
+   "consequent": "Discount=30-50%",
+   "support": 0.71,
+   "confidence": 93.31,
+   "lift": 3.02,
+   "n_ant": 1
+  },
+  {
+   "antecedent": "Brand=LIBERTY & Category=Footwear",
+   "consequent": "Discount=30-50%",
+   "support": 0.85,
+   "confidence": 88.17,
+   "lift": 2.86,
+   "n_ant": 2
+  },
+  {
+   "antecedent": "Brand=LIBERTY & Platform=Udaan",
+   "consequent": "Discount=30-50%",
+   "support": 0.85,
+   "confidence": 88.17,
+   "lift": 2.86,
+   "n_ant": 2
+  }
+ ],
+ "perm_listing": {
+  "runs": [
+   {
+    "rules": 0,
+    "max_lift": 1.0
+   },
+   {
+    "rules": 0,
+    "max_lift": 1.0
+   },
+   {
+    "rules": 0,
+    "max_lift": 1.0
+   },
+   {
+    "rules": 0,
+    "max_lift": 1.0
+   },
+   {
+    "rules": 0,
+    "max_lift": 1.0
+   },
+   {
+    "rules": 0,
+    "max_lift": 1.0
+   },
+   {
+    "rules": 0,
+    "max_lift": 1.0
+   },
+   {
+    "rules": 0,
+    "max_lift": 1.0
+   },
+   {
+    "rules": 0,
+    "max_lift": 1.0
+   },
+   {
+    "rules": 0,
+    "max_lift": 1.0
+   }
+  ],
+  "mean_rules": 0.0,
+  "max_lift_over_runs": 1.0
+ },
+ "apriori_brand": {
+  "n_tx": 1059,
+  "n_items": 37,
+  "n_rules": 170,
+  "thresholds": [
+   0.02,
+   0.4,
+   1.5
+  ]
+ },
+ "top_rules_brand": [
+  {
+   "antecedent": "Cat=men_Sports",
+   "consequent": "Cat=women_Sports",
+   "support": 2.08,
+   "confidence": 44.0,
+   "lift": 12.26,
+   "n_ant": 1
+  },
+  {
+   "antecedent": "Cat=women_Sports",
+   "consequent": "Cat=men_Sports",
+   "support": 2.08,
+   "confidence": 57.89,
+   "lift": 12.26,
+   "n_ant": 1
+  },
+  {
+   "antecedent": "Cat=Tops & Cat=Tshirts",
+   "consequent": "Cat=Jeans & Jeggings",
+   "support": 2.08,
+   "confidence": 57.89,
+   "lift": 10.95,
+   "n_ant": 2
+  },
+  {
+   "antecedent": "Cat=Kurtas & Cat=Dresses & Gowns",
+   "consequent": "Cat=Kurta Suit Sets",
+   "support": 2.27,
+   "confidence": 88.89,
+   "lift": 10.95,
+   "n_ant": 2
+  },
+  {
+   "antecedent": "Cat=Tops & Cat=Trousers & Pants",
+   "consequent": "Cat=Jeans & Jeggings",
+   "support": 2.27,
+   "confidence": 53.33,
+   "lift": 10.09,
+   "n_ant": 2
+  },
+  {
+   "antecedent": "Cat=Dresses & Gowns",
+   "consequent": "Cat=Kurta Suit Sets",
+   "support": 2.74,
+   "confidence": 78.38,
+   "lift": 9.65,
+   "n_ant": 1
+  },
+  {
+   "antecedent": "Cat=women_Slippers & Cat=women_Sports",
+   "consequent": "Cat=women_Casuals",
+   "support": 2.17,
+   "confidence": 82.14,
+   "lift": 8.61,
+   "n_ant": 2
+  },
+  {
+   "antecedent": "Cat=Jeans",
+   "consequent": "Cat=Shirts",
+   "support": 2.36,
+   "confidence": 65.79,
+   "lift": 8.29,
+   "n_ant": 1
+  },
+  {
+   "antecedent": "Cat=women_Slippers & Cat=men_Casuals",
+   "consequent": "Cat=men_Sandals",
+   "support": 2.93,
+   "confidence": 72.09,
+   "lift": 8.21,
+   "n_ant": 2
+  },
+  {
+   "antecedent": "Cat=women_Casuals & Cat=men_Sandals",
+   "consequent": "Cat=men_Casuals",
+   "support": 2.83,
+   "confidence": 85.71,
+   "lift": 8.1,
+   "n_ant": 2
+  }
+ ],
+ "perm_brand": {
+  "runs": [
+   {
+    "rules": 0,
+    "max_lift": 1.0
+   },
+   {
+    "rules": 0,
+    "max_lift": 1.0
+   },
+   {
+    "rules": 0,
+    "max_lift": 1.0
+   },
+   {
+    "rules": 0,
+    "max_lift": 1.0
+   },
+   {
+    "rules": 0,
+    "max_lift": 1.0
+   },
+   {
+    "rules": 0,
+    "max_lift": 1.0
+   },
+   {
+    "rules": 0,
+    "max_lift": 1.0
+   },
+   {
+    "rules": 0,
+    "max_lift": 1.0
+   },
+   {
+    "rules": 0,
+    "max_lift": 1.0
+   },
+   {
+    "rules": 0,
+    "max_lift": 1.0
+   }
+  ],
+  "mean_rules": 0.0,
+  "max_lift_over_runs": 1.0
+ },
+ "category_audit": [
+  {
+   "category": "Footwear",
+   "n": 13140,
+   "med_price": 299.0,
+   "med_mrp": 699.0,
+   "med_disc": 47.3,
+   "share_over50": 46.5
+  },
+  {
+   "category": "Women's Ethnic",
+   "n": 7883,
+   "med_price": 464.0,
+   "med_mrp": 1199.0,
+   "med_disc": 58.5,
+   "share_over50": 70.1
+  },
+  {
+   "category": "Sarees",
+   "n": 5977,
+   "med_price": 1053.0,
+   "med_mrp": 2799.0,
+   "med_disc": 60.6,
+   "share_over50": 67.4
+  },
+  {
+   "category": "men_Slippers",
+   "n": 5571,
+   "med_price": 161.0,
+   "med_mrp": 349.0,
+   "med_disc": 50.5,
+   "share_over50": 51.9
+  },
+  {
+   "category": "women_Slippers",
+   "n": 4173,
+   "med_price": 140.0,
+   "med_mrp": 294.0,
+   "med_disc": 53.4,
+   "share_over50": 58.1
+  },
+  {
+   "category": "Men's Garments",
+   "n": 4017,
+   "med_price": 247.0,
+   "med_mrp": 770.0,
+   "med_disc": 61.2,
+   "share_over50": 73.2
+  },
+  {
+   "category": "Kurtas",
+   "n": 3913,
+   "med_price": 572.0,
+   "med_mrp": 1699.0,
+   "med_disc": 61.5,
+   "share_over50": 67.1
+  },
+  {
+   "category": "Tops",
+   "n": 3232,
+   "med_price": 616.0,
+   "med_mrp": 1299.0,
+   "med_disc": 48.9,
+   "share_over50": 44.2
+  },
+  {
+   "category": "Kurta Suit Sets",
+   "n": 2903,
+   "med_price": 1050.0,
+   "med_mrp": 2999.0,
+   "med_disc": 61.0,
+   "share_over50": 67.1
+  },
+  {
+   "category": "men_Casuals",
+   "n": 2361,
+   "med_price": 265.0,
+   "med_mrp": 749.0,
+   "med_disc": 67.0,
+   "share_over50": 80.3
+  },
+  {
+   "category": "women_Sandals",
+   "n": 2274,
+   "med_price": 260.0,
+   "med_mrp": 699.0,
+   "med_disc": 62.8,
+   "share_over50": 83.6
+  },
+  {
+   "category": "Tshirts",
+   "n": 2177,
+   "med_price": 437.0,
+   "med_mrp": 999.0,
+   "med_disc": 48.0,
+   "share_over50": 42.9
+  }
+ ],
+ "segment_audit": [
+  {
+   "segment": "Ethnic",
+   "n": 22530,
+   "med_price": 681.0,
+   "med_disc": 60.0,
+   "share_over50": 68.0
+  },
+  {
+   "segment": "Footwear",
+   "n": 35008,
+   "med_price": 247.0,
+   "med_disc": 52.5,
+   "share_over50": 54.5
+  },
+  {
+   "segment": "Other",
+   "n": 11636,
+   "med_price": 344.0,
+   "med_disc": 60.9,
+   "share_over50": 69.6
+  },
+  {
+   "segment": "Western",
+   "n": 21708,
+   "med_price": 624.0,
+   "med_disc": 49.9,
+   "share_over50": 43.6
+  }
+ ],
+ "platform_audit": [
+  {
+   "platform": "Ajio",
+   "n": 19233,
+   "med_price": 1131.0,
+   "med_mrp": 2199.0,
+   "med_disc": 45.0
+  },
+  {
+   "platform": "Ajio B2B",
+   "n": 18543,
+   "med_price": 459.0,
+   "med_mrp": 1299.0,
+   "med_disc": 63.8
+  },
+  {
+   "platform": "Ajio Trends",
+   "n": 4545,
+   "med_price": 612.0,
+   "med_mrp": 1049.0,
+   "med_disc": 49.9
+  },
+  {
+   "platform": "Bijnis",
+   "n": 21899,
+   "med_price": 215.0,
+   "med_mrp": 499.0,
+   "med_disc": 57.2
+  },
+  {
+   "platform": "Udaan",
+   "n": 26662,
+   "med_price": 320.0,
+   "med_mrp": 829.0,
+   "med_disc": 54.8
+  }
+ ],
+ "brand_matrix": {
+  "n_brands": 188,
+  "med_price_cut": 449.5,
+  "med_disc_cut": 50.936882341483695,
+  "counts": {
+   "Budget / Deep-discount": 55,
+   "Premium / Value-driven": 55,
+   "Premium / Discount-driven": 39,
+   "Budget / Value-driven": 39
+  },
+  "examples": {
+   "Premium / Discount-driven": [
+    {
+     "brand": "JANASYA",
+     "n": 752,
+     "med_price": 577.0,
+     "med_disc": 73.7
+    },
+    {
+     "brand": "TRIVENI",
+     "n": 674,
+     "med_price": 1159.0,
+     "med_disc": 59.3
+    },
+    {
+     "brand": "RANGMAYEE",
+     "n": 377,
+     "med_price": 611.0,
+     "med_disc": 82.3
+    },
+    {
+     "brand": "AARIKA GIRLS ETHNIC",
+     "n": 301,
+     "med_price": 496.0,
+     "med_disc": 75.0
+    },
+    {
+     "brand": "MISS CHASE",
+     "n": 298,
+     "med_price": 615.5,
+     "med_disc": 71.9
+    }
+   ],
+   "Budget / Deep-discount": [
+    {
+     "brand": "PRINAL",
+     "n": 338,
+     "med_price": 244.0,
+     "med_disc": 66.5
+    },
+    {
+     "brand": "LEE",
+     "n": 307,
+     "med_price": 290.0,
+     "med_disc": 71.0
+    },
+    {
+     "brand": "RACECOURSE",
+     "n": 296,
+     "med_price": 262.0,
+     "med_disc": 62.5
+    },
+    {
+     "brand": "APNISHA",
+     "n": 271,
+     "med_price": 345.0,
+     "med_disc": 77.1
+    },
+    {
+     "brand": "BIRDE",
+     "n": 266,
+     "med_price": 195.0,
+     "med_disc": 70.9
+    }
+   ],
+   "Budget / Value-driven": [
+    {
+     "brand": "VENUS",
+     "n": 1129,
+     "med_price": 188.0,
+     "med_disc": 38.3
+    },
+    {
+     "brand": "ASIAN",
+     "n": 688,
+     "med_price": 353.0,
+     "med_disc": 43.0
+    },
+    {
+     "brand": "VKC",
+     "n": 552,
+     "med_price": 225.0,
+     "med_disc": 31.8
+    },
+    {
+     "brand": "LANCER",
+     "n": 480,
+     "med_price": 437.0,
+     "med_disc": 37.4
+    },
+    {
+     "brand": "TUCSON",
+     "n": 433,
+     "med_price": 186.0,
+     "med_disc": 38.0
+    }
+   ],
+   "Premium / Value-driven": [
+    {
+     "brand": "LIBERTY",
+     "n": 889,
+     "med_price": 908.0,
+     "med_disc": 30.2
+    },
+    {
+     "brand": "CLOVIA",
+     "n": 554,
+     "med_price": 480.0,
+     "med_disc": 50.0
+    },
+    {
+     "brand": "CAMPUS",
+     "n": 546,
+     "med_price": 731.0,
+     "med_disc": 39.1
+    },
+    {
+     "brand": "DNMX",
+     "n": 419,
+     "med_price": 674.0,
+     "med_disc": 40.0
+    },
+    {
+     "brand": "SPARX",
+     "n": 403,
+     "med_price": 574.0,
+     "med_disc": 30.7
+    }
+   ]
+  }
+ }
+}

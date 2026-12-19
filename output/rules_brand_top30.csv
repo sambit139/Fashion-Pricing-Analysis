@@ -1,0 +1,31 @@
+antecedent,consequent,support,confidence,lift,n_ant
+Cat=men_Sports,Cat=women_Sports,2.077,44.0,12.262,1
+Cat=women_Sports,Cat=men_Sports,2.077,57.895,12.262,1
+Cat=Tops & Cat=Tshirts,Cat=Jeans & Jeggings,2.077,57.895,10.948,2
+Cat=Kurtas & Cat=Dresses & Gowns,Cat=Kurta Suit Sets,2.266,88.889,10.946,2
+Cat=Tops & Cat=Trousers & Pants,Cat=Jeans & Jeggings,2.266,53.333,10.086,2
+Cat=Dresses & Gowns,Cat=Kurta Suit Sets,2.738,78.378,9.651,1
+Cat=women_Slippers & Cat=women_Sports,Cat=women_Casuals,2.172,82.143,8.613,2
+Cat=Jeans,Cat=Shirts,2.361,65.789,8.294,1
+Cat=women_Slippers & Cat=men_Casuals,Cat=men_Sandals,2.927,72.093,8.209,2
+Cat=women_Casuals & Cat=men_Sandals,Cat=men_Casuals,2.833,85.714,8.105,2
+Cat=Tops & Cat=Trousers & Pants,Cat=Dresses,3.588,84.444,8.056,2
+Cat=men_Casuals & Cat=women_Sandals,Cat=women_Casuals,2.077,75.862,7.954,2
+Cat=Kurta Suit Sets & Cat=Dresses & Gowns,Cat=Kurtas,2.266,82.759,7.825,2
+Cat=men_Slippers & Cat=women_Sandals,Cat=men_Sandals,2.644,68.293,7.777,2
+Cat=women_Slippers & Cat=women_Casuals,Cat=women_Sandals,4.249,65.217,7.674,2
+Cat=Kurtas,Cat=Kurta Suit Sets,6.516,61.607,7.586,1
+Cat=Kurta Suit Sets,Cat=Kurtas,6.516,80.233,7.586,1
+Cat=women_Slippers & Cat=men_Casuals,Cat=women_Casuals,2.927,72.093,7.559,2
+Cat=Trousers & Pants & Cat=Jeans & Jeggings,Cat=Tops,2.266,96.0,7.475,2
+Cat=Track Pants,Cat=Shorts,2.077,41.509,7.326,1
+Cat=men_Slippers & Cat=men_Casuals,Cat=men_Sandals,3.399,64.286,7.32,2
+Cat=Dresses & Cat=Trousers & Pants,Cat=Tops,3.588,92.683,7.217,2
+Cat=Tops & Cat=Jeans & Jeggings,Cat=Trousers & Pants,2.266,57.143,7.204,2
+Cat=women_Slippers & Cat=men_Sandals,Cat=women_Sandals,2.833,61.224,7.204,2
+Cat=Jackets & Coats,Cat=Shirts,2.266,57.143,7.204,1
+Cat=men_Slippers & Cat=women_Casuals,Cat=men_Casuals,3.305,76.087,7.194,2
+Cat=men_Slippers & Cat=women_Casuals,Cat=men_Sandals,2.738,63.043,7.179,2
+Cat=women_Sports,Cat=women_Casuals,2.455,68.421,7.174,1
+Cat=men_Casuals & Cat=women_Casuals,Cat=men_Sandals,2.833,61.224,6.972,2
+Cat=Footwear & Cat=men_Casuals,Cat=men_Sandals,2.927,60.784,6.922,2
